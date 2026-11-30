@@ -2,10 +2,10 @@
   "season": 2026,
   "source": "CBF",
   "status": "up_to_date",
-  "last_sync_at_utc": "2026-11-29T03:25:01Z",
+  "last_sync_at_utc": "2026-11-30T12:37:07Z",
   "total_matches": 380,
-  "played_matches": 364,
-  "future_matches": 16,
+  "played_matches": 370,
+  "future_matches": 10,
   "automation_enabled": true,
   "checks_per_day": 4
 }
